@@ -19,7 +19,7 @@ This project focuses on analyzing sales data using Microsoft Excel. The dashboar
 | File | Description |
 |---|---|
 | `Sales Dashboard.xlsm` | Excel workbook containing the dashboard and raw sales data |
-| `Dashboard-Preview` | Screenshot of the Excel Sales Dashboard |
+| `Dashboard-Preview.png` | Screenshot of the Excel Sales Dashboard |
 | `README.md` | Project documentation |
 
 ## 📊 Dataset Information
